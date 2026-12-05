@@ -59,7 +59,9 @@ h2 { font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; margin: 0 0 18px; f
 .hero .kicker { color: var(--gold); }
 .hero h1 { font-size: clamp(64px, 10vw, 132px); line-height: .92; margin: 0 0 18px; font-weight: 900; color: var(--gold);
   text-shadow: 0 4px 0 #6b2c07, 0 10px 40px rgba(0,0,0,.6); }
-.say { font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; max-width: 560px; color: #f6eadb; margin: 0 0 28px; }
+.say { font-size: clamp(20px, 2.2vw, 26px); line-height: 1.4; max-width: 560px; color: #f6eadb; margin: 0 0 18px; }
+.free-try { display: inline-block; max-width: 560px; margin: 0 0 26px; padding: 12px 18px; border-radius: 16px; background: rgba(46,125,50,.28); border: 1px solid rgba(165,214,167,.55); color: #f1f8e9; font-size: 16px; line-height: 1.45; }
+.free-try b { color: #c5e1a5; }
 .cta { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; margin-bottom: 34px; }
 .soon { display: inline-block; padding: 14px 26px; border-radius: 999px; background: var(--ember); color: #fff; font-weight: 800; font-size: 18px; box-shadow: 0 8px 24px rgba(228,87,12,.45); }
 .ghost { color: #fff; font-weight: 700; text-decoration: none; padding: 12px 22px; border: 2px solid rgba(255,255,255,.7); border-radius: 999px; }
